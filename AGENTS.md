@@ -1,6 +1,6 @@
 # oil-slide
 
-Oil Slide 开源仓库：包含通用 Agent Skill（`oil-slide/`）与 DeepSeek Harness 插件（`dsh-plugin/`）。
+DJ Slide 开源仓库：包含通用 Agent Skill（`oil-slide/`）与 DeepSeek Harness 插件（`dsh-plugin/`）。
 
 ## 目录与按任务规范路由
 

@@ -1,10 +1,10 @@
 # dsh-oil-slide
 
-DeepSeek Harness (`dsh`) plugin for **[Oil Slide](https://slide.oiloil.org)** (`oil-slide`) — designs the whole presentation as visual drafts first, then rebuilds every slide as an interactive HTML deck and editable native PowerPoint (`.pptx`).
+DeepSeek Harness (`dsh`) plugin for **[DJ Slide](https://slide.oiloil.org)** (`oil-slide`) — designs the whole presentation as visual drafts first, then rebuilds every slide as an interactive HTML deck and editable native PowerPoint (`.pptx`).
 
-Oil Slide 的 DeepSeek Harness 官方插件：在右侧栏提供与 Oil Slide Studio 对齐的设计稿画廊、实时 HTML 幻灯片画布、设计稿拉帘对比、离线单文件 HTML 导出与原生可编辑 PPTX 编译导出。
+DJ Slide 的 DeepSeek Harness 官方插件：在右侧栏提供与 DJ Slide Studio 对齐的设计稿画廊、实时 HTML 幻灯片画布、设计稿拉帘对比、离线单文件 HTML 导出与原生可编辑 PPTX 编译导出。
 
-![Oil Slide Showcase](https://raw.githubusercontent.com/oil-oil/oil-slide/main/docs/assets/showcase.webp)
+![DJ Slide Showcase](https://raw.githubusercontent.com/oil-oil/oil-slide/main/docs/assets/showcase.webp)
 
 ## Requirements
 
@@ -14,7 +14,7 @@ Oil Slide 的 DeepSeek Harness 官方插件：在右侧栏提供与 Oil Slide St
 
 ## Install
 
-Replace `web` with your profile name if needed, then restart Harness to open the **Oil Slide** right-sidebar panel.
+Replace `web` with your profile name if needed, then restart Harness to open the **DJ Slide** right-sidebar panel.
 
 From npm (recommended once published):
 
@@ -36,7 +36,7 @@ dsh plugin --profile web add "github:oil-oil/oil-slide#path:/dsh-plugin"
   - **Live HTML Canvas (`幻灯片`)**: Scaled 16:9, 3:4, 9:16 and 1:1 deck preview with inlined local assets, lazy-mounted bottom thumbnail strip, split-curtain / full-page draft comparison, and fullscreen presentation mode.
   - **One-click Export**: Download offline single-file standalone `.html` (with interactive slide navigation intact) or compile & open native editable `.pptx`.
 - **Host tools**:
-  - `oil_slide_doctor`: Checks Python 3.10+, Pillow, `python-pptx`, Playwright/Chromium, `oil-slide` scripts, and Oil Slide image login status.
+  - `oil_slide_doctor`: Checks Python 3.10+, Pillow, `python-pptx`, Playwright/Chromium, `oil-slide` scripts, and DJ Slide image login status.
   - `oil_slide_assemble` rebuilds fragments and returns the actual canvas and theme variables.
   - `oil_slide_verify` runs Chromium HTML checks and returns the structural verdict, strict exit code, delivery status, chrome issues and skipped checks.
   - `oil_slide_manage_slides` deletes or reorders physical pages in one layer. Check the unbound counters and orphaned CSS selectors before export.
@@ -48,13 +48,13 @@ Preview frames disable scripts and external loads. Standalone exports preserve t
 
 ## Image Sign-In & Credits
 
-Optional if your host already provides an image generation tool. To use the bundled Oil Slide image CLI:
+Optional if your host already provides an image generation tool. To use the bundled DJ Slide image CLI:
 
 ```bash
 node <skill>/scripts/oiloil-image.mjs login
 ```
 
-Credentials are stored in `oil-slide/config.json` under your platform config directory (`$XDG_CONFIG_HOME` / `~/.config` / `%APPDATA%`). `OIL_SLIDE_TOKEN` and `OIL_TOKEN` environment overrides are also supported. Image generation uses **Oil Slide credits** — [check your balance or top up](https://slide.oiloil.org/credits?utm_source=github&utm_medium=readme).
+Credentials are stored in `oil-slide/config.json` under your platform config directory (`$XDG_CONFIG_HOME` / `~/.config` / `%APPDATA%`). `OIL_SLIDE_TOKEN` and `OIL_TOKEN` environment overrides are also supported. Image generation uses **DJ Slide credits** — [check your balance or top up](https://slide.oiloil.org/credits?utm_source=github&utm_medium=readme).
 
 ## Development
 

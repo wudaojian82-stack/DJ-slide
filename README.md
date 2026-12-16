@@ -1,6 +1,6 @@
-[![License: MIT](https://img.shields.io/badge/license-MIT-60675f?style=flat-square)](LICENSE) ![Version](https://img.shields.io/badge/version-0.10.0-3A83EF?style=flat-square) [![Oil Slide](https://img.shields.io/badge/Oil%20Slide-slide.oiloil.org-292e2b?style=flat-square)](https://slide.oiloil.org/?utm_source=github&utm_medium=readme)
+[![License: MIT](https://img.shields.io/badge/license-MIT-60675f?style=flat-square)](LICENSE) ![Version](https://img.shields.io/badge/version-0.10.0-3A83EF?style=flat-square) [![DJ Slide](https://img.shields.io/badge/Oil%20Slide-slide.oiloil.org-292e2b?style=flat-square)](https://slide.oiloil.org/?utm_source=github&utm_medium=readme)
 
-**Oil Slide** 是给 AI Agent 用的演示文稿 Skill。它先像设计师一样画出整套设计稿（16:9 演示文稿，或 3:4 小红书图文），你确认方向后，再把每一页还原成能直接改字的网页幻灯片，需要时导出原生 `.pptx`。
+**DJ Slide** 是给 AI Agent 用的演示文稿 Skill。它先像设计师一样画出整套设计稿（16:9 演示文稿，或 3:4 小红书图文），你确认方向后，再把每一页还原成能直接改字的网页幻灯片，需要时导出原生 `.pptx`。
 
 > **不想装任何东西？** 打开 **[slide.oiloil.org](https://slide.oiloil.org/?utm_source=github&utm_medium=readme)**，在浏览器里说一句话就能做：先挑画风，再下载 PPTX 或整套图片。新账号送 100 积分。
 
@@ -48,7 +48,7 @@ npx skills add oil-oil/oil-slide
 
 **DeepSeek Harness 插件**
 
-安装后重启 Harness，就能在右侧的 Oil Slide 面板查看设计稿、预览幻灯片和导出 PPTX。如果你用的是其他 profile，把 `web` 换成对应名称。
+安装后重启 Harness，就能在右侧的 DJ Slide 面板查看设计稿、预览幻灯片和导出 PPTX。如果你用的是其他 profile，把 `web` 换成对应名称。
 
 ```bash
 dsh plugin --profile web add "github:oil-oil/oil-slide#path:/dsh-plugin"
@@ -93,12 +93,12 @@ dsh plugin --profile web add "github:oil-oil/oil-slide#path:/dsh-plugin"
 
 用哪个生图工具由你决定。Agent 自带生图工具时，第一次出图前它会问你一次：
 
-- **Oil Slide 生图（推荐）**：专为这个 Skill 调过尺寸和参考图，整套画风和角色更稳定，服务端会在多条生图渠道之间自动切换，更不容易失败。每张 4 积分，新账号送 100 积分。
-- **Agent 自带的生图工具**：不花 Oil Slide 积分，但各家对尺寸和参考图的支持不一样，整套更容易走样。
+- **DJ Slide 生图（推荐）**：专为这个 Skill 调过尺寸和参考图，整套画风和角色更稳定，服务端会在多条生图渠道之间自动切换，更不容易失败。每张 4 积分，新账号送 100 积分。
+- **Agent 自带的生图工具**：不花 DJ Slide 积分，但各家对尺寸和参考图的支持不一样，整套更容易走样。
 
 选过就记住，随时可以改。
 
-用 Oil Slide 生图需要 Node.js 22+，先登录账号：
+用 DJ Slide 生图需要 Node.js 22+，先登录账号：
 
 ```bash
 node oil-slide/scripts/oiloil-image.mjs login     # 登录
@@ -107,7 +107,7 @@ node oil-slide/scripts/oiloil-image.mjs pref set host     # 以后固定用 Agen
 node oil-slide/scripts/oiloil-image.mjs pref set oiloil   # 以后固定用 Oil Slide 生图
 ```
 
-生图消耗 Oil Slide 积分（每张图 4 积分），新账号送 100 积分，和网页版共用一个账号。[查看余额或充值](https://slide.oiloil.org/credits?utm_source=github&utm_medium=readme)
+生图消耗 DJ Slide 积分（每张图 4 积分），新账号送 100 积分，和网页版共用一个账号。[查看余额或充值](https://slide.oiloil.org/credits?utm_source=github&utm_medium=readme)
 
 ## 连接工作区（网页版与 MCP）
 
